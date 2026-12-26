@@ -1,11 +1,6 @@
 {
   "data": {
     "user": {
-      "name": "Ishwari Bhoyar",
-      "login": "ishwaribhoyar",
-      "bio": "SIH 25\u2019 Finalist | Python Developer | IT Undergrad @ PCE\u201927 | PIC 2025 Winner - Advance Vidharbha",
-      "websiteUrl": "https://ishwaribhoyar.vercel.app",
-      "location": null,
       "followers": {
         "totalCount": 1
       },
@@ -13,19 +8,830 @@
         "totalCount": 1
       },
       "repositories": {
-        "totalCount": 18
+        "totalCount": 18,
+        "nodes": [
+          {
+            "name": "AI-IDE-Prototype",
+            "isPrivate": false,
+            "stargazerCount": 0,
+            "forkCount": 0,
+            "languages": {
+              "edges": [
+                {
+                  "size": 104167,
+                  "node": {
+                    "name": "JavaScript"
+                  }
+                },
+                {
+                  "size": 31706,
+                  "node": {
+                    "name": "CSS"
+                  }
+                },
+                {
+                  "size": 688,
+                  "node": {
+                    "name": "Python"
+                  }
+                },
+                {
+                  "size": 361,
+                  "node": {
+                    "name": "HTML"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "name": "UGC-NBA-Approval-AI-For-SIH-2025",
+            "isPrivate": false,
+            "stargazerCount": 2,
+            "forkCount": 0,
+            "languages": {
+              "edges": [
+                {
+                  "size": 1495556,
+                  "node": {
+                    "name": "Python"
+                  }
+                },
+                {
+                  "size": 456372,
+                  "node": {
+                    "name": "TypeScript"
+                  }
+                },
+                {
+                  "size": 16418,
+                  "node": {
+                    "name": "HTML"
+                  }
+                },
+                {
+                  "size": 7356,
+                  "node": {
+                    "name": "CSS"
+                  }
+                },
+                {
+                  "size": 2698,
+                  "node": {
+                    "name": "JavaScript"
+                  }
+                },
+                {
+                  "size": 1543,
+                  "node": {
+                    "name": "Dockerfile"
+                  }
+                },
+                {
+                  "size": 467,
+                  "node": {
+                    "name": "Batchfile"
+                  }
+                },
+                {
+                  "size": 157,
+                  "node": {
+                    "name": "Shell"
+                  }
+                },
+                {
+                  "size": 19,
+                  "node": {
+                    "name": "Procfile"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "name": "ishwaribhoyar",
+            "isPrivate": false,
+            "stargazerCount": 0,
+            "forkCount": 0,
+            "languages": {
+              "edges": [
+                {
+                  "size": 67420,
+                  "node": {
+                    "name": "Python"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "name": "iveri-ai-",
+            "isPrivate": false,
+            "stargazerCount": 0,
+            "forkCount": 0,
+            "languages": {
+              "edges": [
+                {
+                  "size": 202273,
+                  "node": {
+                    "name": "TypeScript"
+                  }
+                },
+                {
+                  "size": 70904,
+                  "node": {
+                    "name": "Python"
+                  }
+                },
+                {
+                  "size": 5008,
+                  "node": {
+                    "name": "CSS"
+                  }
+                },
+                {
+                  "size": 846,
+                  "node": {
+                    "name": "JavaScript"
+                  }
+                },
+                {
+                  "size": 788,
+                  "node": {
+                    "name": "HTML"
+                  }
+                },
+                {
+                  "size": 49,
+                  "node": {
+                    "name": "Procfile"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "name": "IntelliRAG",
+            "isPrivate": false,
+            "stargazerCount": 2,
+            "forkCount": 0,
+            "languages": {
+              "edges": [
+                {
+                  "size": 686774,
+                  "node": {
+                    "name": "Python"
+                  }
+                },
+                {
+                  "size": 194690,
+                  "node": {
+                    "name": "JavaScript"
+                  }
+                },
+                {
+                  "size": 57533,
+                  "node": {
+                    "name": "CSS"
+                  }
+                },
+                {
+                  "size": 52651,
+                  "node": {
+                    "name": "HTML"
+                  }
+                },
+                {
+                  "size": 383,
+                  "node": {
+                    "name": "Batchfile"
+                  }
+                },
+                {
+                  "size": 58,
+                  "node": {
+                    "name": "Procfile"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "name": "TermiNews-Terminal-Based-Multi-Source-RAG-News-Assistant",
+            "isPrivate": false,
+            "stargazerCount": 2,
+            "forkCount": 0,
+            "languages": {
+              "edges": [
+                {
+                  "size": 234630,
+                  "node": {
+                    "name": "Python"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "name": "Clinic-lens-AI",
+            "isPrivate": false,
+            "stargazerCount": 2,
+            "forkCount": 0,
+            "languages": {
+              "edges": [
+                {
+                  "size": 1060731,
+                  "node": {
+                    "name": "Python"
+                  }
+                },
+                {
+                  "size": 390095,
+                  "node": {
+                    "name": "JavaScript"
+                  }
+                },
+                {
+                  "size": 3203,
+                  "node": {
+                    "name": "CSS"
+                  }
+                },
+                {
+                  "size": 1621,
+                  "node": {
+                    "name": "HTML"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "name": "Swasthya",
+            "isPrivate": false,
+            "stargazerCount": 2,
+            "forkCount": 0,
+            "languages": {
+              "edges": [
+                {
+                  "size": 553419,
+                  "node": {
+                    "name": "Python"
+                  }
+                },
+                {
+                  "size": 329033,
+                  "node": {
+                    "name": "TypeScript"
+                  }
+                },
+                {
+                  "size": 4690,
+                  "node": {
+                    "name": "CSS"
+                  }
+                },
+                {
+                  "size": 794,
+                  "node": {
+                    "name": "HTML"
+                  }
+                },
+                {
+                  "size": 153,
+                  "node": {
+                    "name": "JavaScript"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "name": "IVERI-A-New-Generation-AI-Agent",
+            "isPrivate": false,
+            "stargazerCount": 1,
+            "forkCount": 0,
+            "languages": {
+              "edges": [
+                {
+                  "size": 78129039,
+                  "node": {
+                    "name": "Python"
+                  }
+                },
+                {
+                  "size": 26323120,
+                  "node": {
+                    "name": "TypeScript"
+                  }
+                },
+                {
+                  "size": 801174,
+                  "node": {
+                    "name": "JavaScript"
+                  }
+                },
+                {
+                  "size": 486616,
+                  "node": {
+                    "name": "Shell"
+                  }
+                },
+                {
+                  "size": 454332,
+                  "node": {
+                    "name": "PowerShell"
+                  }
+                },
+                {
+                  "size": 434546,
+                  "node": {
+                    "name": "TeX"
+                  }
+                },
+                {
+                  "size": 229674,
+                  "node": {
+                    "name": "CSS"
+                  }
+                },
+                {
+                  "size": 212213,
+                  "node": {
+                    "name": "Nix"
+                  }
+                },
+                {
+                  "size": 195597,
+                  "node": {
+                    "name": "Rust"
+                  }
+                },
+                {
+                  "size": 177133,
+                  "node": {
+                    "name": "HTML"
+                  }
+                },
+                {
+                  "size": 156486,
+                  "node": {
+                    "name": "BibTeX Style"
+                  }
+                },
+                {
+                  "size": 26647,
+                  "node": {
+                    "name": "Dockerfile"
+                  }
+                },
+                {
+                  "size": 19211,
+                  "node": {
+                    "name": "MDX"
+                  }
+                },
+                {
+                  "size": 18174,
+                  "node": {
+                    "name": "DIGITAL Command Language"
+                  }
+                },
+                {
+                  "size": 9634,
+                  "node": {
+                    "name": "C"
+                  }
+                },
+                {
+                  "size": 7730,
+                  "node": {
+                    "name": "AutoHotkey"
+                  }
+                },
+                {
+                  "size": 3748,
+                  "node": {
+                    "name": "Batchfile"
+                  }
+                },
+                {
+                  "size": 2740,
+                  "node": {
+                    "name": "Go Template"
+                  }
+                },
+                {
+                  "size": 1054,
+                  "node": {
+                    "name": "Makefile"
+                  }
+                },
+                {
+                  "size": 355,
+                  "node": {
+                    "name": "Roff"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "name": "business",
+            "isPrivate": false,
+            "stargazerCount": 2,
+            "forkCount": 0,
+            "languages": {
+              "edges": [
+                {
+                  "size": 831475,
+                  "node": {
+                    "name": "TypeScript"
+                  }
+                },
+                {
+                  "size": 9260,
+                  "node": {
+                    "name": "Python"
+                  }
+                },
+                {
+                  "size": 3563,
+                  "node": {
+                    "name": "JavaScript"
+                  }
+                },
+                {
+                  "size": 1582,
+                  "node": {
+                    "name": "HTML"
+                  }
+                },
+                {
+                  "size": 679,
+                  "node": {
+                    "name": "CSS"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "name": "AI-Terminal",
+            "isPrivate": false,
+            "stargazerCount": 1,
+            "forkCount": 0,
+            "languages": {
+              "edges": [
+                {
+                  "size": 127510,
+                  "node": {
+                    "name": "Python"
+                  }
+                },
+                {
+                  "size": 23028,
+                  "node": {
+                    "name": "JavaScript"
+                  }
+                },
+                {
+                  "size": 11296,
+                  "node": {
+                    "name": "CSS"
+                  }
+                },
+                {
+                  "size": 7254,
+                  "node": {
+                    "name": "HTML"
+                  }
+                },
+                {
+                  "size": 3757,
+                  "node": {
+                    "name": "Shell"
+                  }
+                },
+                {
+                  "size": 848,
+                  "node": {
+                    "name": "Dockerfile"
+                  }
+                },
+                {
+                  "size": 681,
+                  "node": {
+                    "name": "Batchfile"
+                  }
+                },
+                {
+                  "size": 52,
+                  "node": {
+                    "name": "Procfile"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "name": "intellirag",
+            "isPrivate": false,
+            "stargazerCount": 0,
+            "forkCount": 0,
+            "languages": {
+              "edges": [
+                {
+                  "size": 686774,
+                  "node": {
+                    "name": "Python"
+                  }
+                },
+                {
+                  "size": 194690,
+                  "node": {
+                    "name": "JavaScript"
+                  }
+                },
+                {
+                  "size": 57533,
+                  "node": {
+                    "name": "CSS"
+                  }
+                },
+                {
+                  "size": 52651,
+                  "node": {
+                    "name": "HTML"
+                  }
+                },
+                {
+                  "size": 383,
+                  "node": {
+                    "name": "Batchfile"
+                  }
+                },
+                {
+                  "size": 58,
+                  "node": {
+                    "name": "Procfile"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "name": "Iveri-AI-customer-support-assistant-for-IDEVIFY",
+            "isPrivate": false,
+            "stargazerCount": 2,
+            "forkCount": 0,
+            "languages": {
+              "edges": [
+                {
+                  "size": 746839,
+                  "node": {
+                    "name": "Python"
+                  }
+                },
+                {
+                  "size": 527738,
+                  "node": {
+                    "name": "HTML"
+                  }
+                },
+                {
+                  "size": 49762,
+                  "node": {
+                    "name": "JavaScript"
+                  }
+                },
+                {
+                  "size": 1871,
+                  "node": {
+                    "name": "Dockerfile"
+                  }
+                },
+                {
+                  "size": 899,
+                  "node": {
+                    "name": "PowerShell"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "name": "Isha-AI",
+            "isPrivate": false,
+            "stargazerCount": 1,
+            "forkCount": 0,
+            "languages": {
+              "edges": [
+                {
+                  "size": 874517,
+                  "node": {
+                    "name": "C++"
+                  }
+                },
+                {
+                  "size": 266920,
+                  "node": {
+                    "name": "Kotlin"
+                  }
+                },
+                {
+                  "size": 172818,
+                  "node": {
+                    "name": "Python"
+                  }
+                },
+                {
+                  "size": 46426,
+                  "node": {
+                    "name": "JavaScript"
+                  }
+                },
+                {
+                  "size": 34247,
+                  "node": {
+                    "name": "CMake"
+                  }
+                },
+                {
+                  "size": 33955,
+                  "node": {
+                    "name": "HTML"
+                  }
+                },
+                {
+                  "size": 17639,
+                  "node": {
+                    "name": "CSS"
+                  }
+                },
+                {
+                  "size": 15178,
+                  "node": {
+                    "name": "PowerShell"
+                  }
+                },
+                {
+                  "size": 821,
+                  "node": {
+                    "name": "Dockerfile"
+                  }
+                },
+                {
+                  "size": 634,
+                  "node": {
+                    "name": "Batchfile"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "name": "Iveri-Hyperion",
+            "isPrivate": false,
+            "stargazerCount": 1,
+            "forkCount": 0,
+            "languages": {
+              "edges": [
+                {
+                  "size": 3191706,
+                  "node": {
+                    "name": "Python"
+                  }
+                },
+                {
+                  "size": 450540,
+                  "node": {
+                    "name": "HTML"
+                  }
+                },
+                {
+                  "size": 136972,
+                  "node": {
+                    "name": "TeX"
+                  }
+                },
+                {
+                  "size": 622,
+                  "node": {
+                    "name": "Shell"
+                  }
+                },
+                {
+                  "size": 564,
+                  "node": {
+                    "name": "Batchfile"
+                  }
+                },
+                {
+                  "size": 416,
+                  "node": {
+                    "name": "PowerShell"
+                  }
+                },
+                {
+                  "size": 307,
+                  "node": {
+                    "name": "Dockerfile"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "name": "rashi-fashion-crm-frontend",
+            "isPrivate": false,
+            "stargazerCount": 0,
+            "forkCount": 0,
+            "languages": {
+              "edges": [
+                {
+                  "size": 146043,
+                  "node": {
+                    "name": "JavaScript"
+                  }
+                },
+                {
+                  "size": 32819,
+                  "node": {
+                    "name": "CSS"
+                  }
+                },
+                {
+                  "size": 671,
+                  "node": {
+                    "name": "Dockerfile"
+                  }
+                },
+                {
+                  "size": 662,
+                  "node": {
+                    "name": "HTML"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "name": "rashi-fashion-crm-backend",
+            "isPrivate": false,
+            "stargazerCount": 0,
+            "forkCount": 0,
+            "languages": {
+              "edges": [
+                {
+                  "size": 108376,
+                  "node": {
+                    "name": "JavaScript"
+                  }
+                },
+                {
+                  "size": 36890,
+                  "node": {
+                    "name": "Python"
+                  }
+                },
+                {
+                  "size": 3781,
+                  "node": {
+                    "name": "PowerShell"
+                  }
+                },
+                {
+                  "size": 472,
+                  "node": {
+                    "name": "Dockerfile"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "name": "video-editor",
+            "isPrivate": false,
+            "stargazerCount": 0,
+            "forkCount": 0,
+            "languages": {
+              "edges": []
+            }
+          }
+        ]
       },
       "starredRepositories": {
-        "totalCount": 16
+        "totalCount": 15
       },
       "contributionsCollection": {
-        "totalCommitContributions": 321,
+        "totalCommitContributions": 322,
         "totalPullRequestContributions": 2,
         "totalIssueContributions": 0,
         "totalRepositoryContributions": 15,
         "restrictedContributionsCount": 86,
         "contributionCalendar": {
-          "totalContributions": 424,
+          "totalContributions": 425,
           "weeks": [
             {
               "contributionDays": [
@@ -1719,7 +2525,7 @@
                 },
                 {
                   "date": "2026-12-26",
-                  "contributionCount": 1
+                  "contributionCount": 2
                 }
               ]
             }
@@ -1727,42 +2533,5 @@
         }
       }
     }
-  },
-  "_lang_totals": {
-    "C++": 874527,
-    "Kotlin": 266920,
-    "Python": 86479874,
-    "JavaScript": 1616602,
-    "CMake": 34247,
-    "HTML": 1270835,
-    "CSS": 368784,
-    "PowerShell": 470825,
-    "Dockerfile": 32037,
-    "Batchfile": 6477,
-    "TeX": 571518,
-    "Shell": 491152,
-    "Procfile": 178,
-    "TypeScript": 28142273,
-    "Nix": 212213,
-    "Rust": 195597,
-    "BibTeX Style": 156486,
-    "MDX": 19211,
-    "DIGITAL Command Language": 18174,
-    "C": 9634,
-    "AutoHotkey": 7730,
-    "Go Template": 2740,
-    "Makefile": 1054,
-    "Roff": 355,
-    "BitBake": 95,
-    "Io": 93,
-    "Perl": 79,
-    "Berry": 63,
-    "Ruby": 58,
-    "Charity": 19,
-    "RenderScript": 14,
-    "IL Assembly": 9,
-    "LOLCODE": 8
-  },
-  "_total_stars": 18,
-  "_public_repos": 15
+  }
 }
