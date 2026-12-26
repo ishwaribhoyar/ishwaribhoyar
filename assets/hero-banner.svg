@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 392" width="1200" height="392" role="img" aria-label="Ishwari Bhoyar — Applied AI Engineer &amp; RAG Systems Architect">
+  <defs>
+    <linearGradient id="paperBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fffdf9"/>
+      <stop offset="52%" stop-color="#f8f9ff"/>
+      <stop offset="100%" stop-color="#f2fbff"/>
+    </linearGradient>
+    <radialGradient id="washPink" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fbcfe8" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#fbcfe8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="washSky" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#bae6fd" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="washAmber" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#fde68a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="washMint" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a7f3d0" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#a7f3d0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentUnderline" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="35%" stop-color="#ec4899"/>
+      <stop offset="70%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <pattern id="heroDots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="0.95" fill="#cbd5e1" opacity="0.65"/></pattern>
+    <filter id="softShadow" x="-12%" y="-12%" width="124%" height="132%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#0f172a" flood-opacity="0.09"/>
+    </filter>
+    <filter id="softShadowSm" x="-12%" y="-18%" width="124%" height="150%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.055"/>
+    </filter>
+    <clipPath id="heroClip"><rect x="1" y="1" width="1198" height="390" rx="22"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#heroClip)">
+    <!-- Soft Warm Paper Base -->
+    <rect width="1200" height="392" fill="url(#paperBg)"/>
+    <!-- Gentle Drifting Watercolor Washes -->
+    <circle cx="150" cy="80" r="240" fill="url(#washPink)">
+      <animate attributeName="cx" values="150;210;150" dur="14s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="80;115;80" dur="12s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="960" cy="120" r="270" fill="url(#washSky)">
+      <animate attributeName="cx" values="960;900;960" dur="15s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="620" cy="340" r="220" fill="url(#washAmber)">
+      <animate attributeName="cx" values="620;560;620" dur="16s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1090" cy="320" r="200" fill="url(#washMint)">
+      <animate attributeName="cy" values="320;275;320" dur="13s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Subtle Notebook Dot Grid -->
+    <rect width="1200" height="392" fill="url(#heroDots)" opacity="0.55"/>
+
+    <!-- Top Editorial Color Ribbon -->
+    <rect x="0" y="0" width="240" height="6" fill="#6366f1"/><rect x="240" y="0" width="240" height="6" fill="#ec4899"/><rect x="480" y="0" width="240" height="6" fill="#f59e0b"/><rect x="720" y="0" width="240" height="6" fill="#10b981"/><rect x="960" y="0" width="240" height="6" fill="#06b6d4"/>
+
+    <!-- Status Pill (Top Left) -->
+    <g transform="translate(64, 42)">
+      <rect width="346" height="30" rx="15" fill="#ffffff" stroke="#a7f3d0" stroke-width="1.3" filter="url(#softShadowSm)"/>
+      <circle cx="18" cy="15" r="4.5" fill="#10b981"/>
+      <circle cx="18" cy="15" r="4.5" fill="none" stroke="#10b981" stroke-width="1.5">
+        <animate attributeName="r" values="4.5;10" dur="2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.8;0" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="32" y="19.5" fill="#065f46" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.5">OPEN TO AI / ML &amp; APM ROLES · DEC 2026</text>
+    </g>
+
+    <!-- Location Eyebrow -->
+    <text x="64" y="106" fill="#64748b" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.4">NAGPUR, INDIA  ·  B.TECH IT '27  ·  PCE</text>
+
+    <!-- Clean Human Editorial Name -->
+    <text x="62" y="176" fill="#0f172a" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="68" font-weight="800" letter-spacing="-2.2">Ishwari Bhoyar<tspan fill="#ec4899">.</tspan></text>
+
+    <!-- Subtle Animated Colorful Underline Bar -->
+    <rect x="64" y="190" width="210" height="5" rx="2.5" fill="url(#accentUnderline)">
+      <animate attributeName="width" values="185;255;185" dur="7s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Smooth Cycling Role Chip -->
+    
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.025;0.170;0.200;1" dur="20.0s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="8;0;0;-8;-8" keyTimes="0;0.025;0.170;0.200;1" dur="20.0s" repeatCount="indefinite"/>
+      <rect x="64" y="210" width="540" height="36" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-opacity="0.24" stroke-width="1"/>
+      <circle cx="84" cy="228" r="4.5" fill="#0284c7"/>
+      <text x="99" y="233" fill="#0284c7" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700">Applied AI Engineer  ·  Hybrid RAG &amp; Retrieval Systems</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.200;0.225;0.370;0.400;1" dur="20.0s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="8;8;0;0;-8;-8" keyTimes="0;0.200;0.225;0.370;0.400;1" dur="20.0s" repeatCount="indefinite"/>
+      <rect x="64" y="210" width="540" height="36" rx="10" fill="#fef3c7" stroke="#b45309" stroke-opacity="0.24" stroke-width="1"/>
+      <circle cx="84" cy="228" r="4.5" fill="#b45309"/>
+      <text x="99" y="233" fill="#b45309" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700">SIH 2025 Grand Finalist  ·  Top 5 / 68,000+ Teams</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.400;0.425;0.570;0.600;1" dur="20.0s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="8;8;0;0;-8;-8" keyTimes="0;0.400;0.425;0.570;0.600;1" dur="20.0s" repeatCount="indefinite"/>
+      <rect x="64" y="210" width="540" height="36" rx="10" fill="#fce7f3" stroke="#be185d" stroke-opacity="0.24" stroke-width="1"/>
+      <circle cx="84" cy="228" r="4.5" fill="#be185d"/>
+      <text x="99" y="233" fill="#be185d" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700">IJRASET &#x27;26 Co-Author  ·  IVERI-Hyperion SLM Research</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.600;0.625;0.770;0.800;1" dur="20.0s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="8;8;0;0;-8;-8" keyTimes="0;0.600;0.625;0.770;0.800;1" dur="20.0s" repeatCount="indefinite"/>
+      <rect x="64" y="210" width="540" height="36" rx="10" fill="#d1fae5" stroke="#047857" stroke-opacity="0.24" stroke-width="1"/>
+      <circle cx="84" cy="228" r="4.5" fill="#047857"/>
+      <text x="99" y="233" fill="#047857" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700">PIC 2025 Winner  ·  Patent Gems of Vidarbha</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.800;0.825;0.970;1.000;1" dur="20.0s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="8;8;0;0;-8;-8" keyTimes="0;0.800;0.825;0.970;1.000;1" dur="20.0s" repeatCount="indefinite"/>
+      <rect x="64" y="210" width="540" height="36" rx="10" fill="#ede9fe" stroke="#6d28d9" stroke-opacity="0.24" stroke-width="1"/>
+      <circle cx="84" cy="228" r="4.5" fill="#6d28d9"/>
+      <text x="99" y="233" fill="#6d28d9" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700">AI Engineer Intern @ Cerevora Technologies Pvt. Ltd.</text>
+    </g>
+
+    <!-- Concise Human Summary -->
+    <text x="64" y="278" fill="#334155" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500">Building grounded RAG pipelines, document intelligence &amp; reliable products.</text>
+
+    <!-- Bottom Flat Metric Cards -->
+    
+    <g transform="translate(64, 304)">
+      <rect width="104" height="52" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2" filter="url(#softShadowSm)"/>
+      <rect x="10" y="0" width="84" height="3" rx="1.5" fill="#d97706" opacity="0.9"/>
+      <text x="12" y="21" fill="#64748b" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" font-weight="700" letter-spacing="0.6">SIH '25</text>
+      <text x="12" y="40" fill="#0f172a" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.2" font-weight="800">Top 5 / 68K+</text>
+    </g>
+    <g transform="translate(178, 304)">
+      <rect width="104" height="52" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2" filter="url(#softShadowSm)"/>
+      <rect x="10" y="0" width="84" height="3" rx="1.5" fill="#db2777" opacity="0.9"/>
+      <text x="12" y="21" fill="#64748b" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" font-weight="700" letter-spacing="0.6">IJRASET '26</text>
+      <text x="12" y="40" fill="#0f172a" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.2" font-weight="800">DOI #85419</text>
+    </g>
+    <g transform="translate(292, 304)">
+      <rect width="104" height="52" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2" filter="url(#softShadowSm)"/>
+      <rect x="10" y="0" width="84" height="3" rx="1.5" fill="#0284c7" opacity="0.9"/>
+      <text x="12" y="21" fill="#64748b" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" font-weight="700" letter-spacing="0.6">PUBLIC REPOS</text>
+      <text x="12" y="40" fill="#0f172a" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.2" font-weight="800">15 Projects</text>
+    </g>
+    <g transform="translate(406, 304)">
+      <rect width="104" height="52" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2" filter="url(#softShadowSm)"/>
+      <rect x="10" y="0" width="84" height="3" rx="1.5" fill="#059669" opacity="0.9"/>
+      <text x="12" y="21" fill="#64748b" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" font-weight="700" letter-spacing="0.6">HACKATHONS</text>
+      <text x="12" y="40" fill="#0f172a" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.2" font-weight="800">11+ Wins</text>
+    </g>
+    <g transform="translate(520, 304)">
+      <rect width="104" height="52" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2" filter="url(#softShadowSm)"/>
+      <rect x="10" y="0" width="84" height="3" rx="1.5" fill="#7c3aed" opacity="0.9"/>
+      <text x="12" y="21" fill="#64748b" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" font-weight="700" letter-spacing="0.6">ACTIVITY</text>
+      <text x="12" y="40" fill="#0f172a" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.2" font-weight="800">424+ / yr</text>
+    </g>
+    <g transform="translate(634, 304)">
+      <rect width="104" height="52" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2" filter="url(#softShadowSm)"/>
+      <rect x="10" y="0" width="84" height="3" rx="1.5" fill="#ea580c" opacity="0.9"/>
+      <text x="12" y="21" fill="#64748b" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" font-weight="700" letter-spacing="0.6">B.TECH CGPA</text>
+      <text x="12" y="40" fill="#0f172a" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.2" font-weight="800">7.82 / 10</text>
+    </g>
+
+    <!-- Right-side Sunlit Floating Code Card (Real Engineer Aesthetic) -->
+    <g transform="translate(778, 62)">
+      <animateTransform attributeName="transform" type="translate" values="778 62;778 54;778 62" dur="5.5s" repeatCount="indefinite"/>
+
+      <!-- Main Window Card -->
+      <rect width="368" height="252" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4" filter="url(#softShadow)"/>
+      <!-- Header Bar -->
+      <path d="M0,16 Q0,0 16,0 L352,0 Q368,0 368,16 L368,40 L0,40 Z" fill="#f8fafc"/>
+      <line x1="0" y1="40" x2="368" y2="40" stroke="#e2e8f0" stroke-width="1"/>
+      <circle cx="20" cy="20" r="5.5" fill="#fb7185"/>
+      <circle cx="38" cy="20" r="5.5" fill="#fbbf24"/>
+      <circle cx="56" cy="20" r="5.5" fill="#34d399"/>
+      <text x="184" y="24" text-anchor="middle" fill="#475569" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">ishwari_profile.py</text>
+      <rect x="312" y="11" width="44" height="18" rx="9" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1"/>
+      <text x="334" y="23.5" text-anchor="middle" fill="#059669" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="700">LIVE</text>
+
+      <!-- Code Lines -->
+      <g font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">
+        <text x="20" y="68"><tspan fill="#94a3b8">1</tspan>  <tspan fill="#7c3aed" font-weight="700">profile</tspan><tspan fill="#334155"> = &#123;</tspan></text>
+        <text x="20" y="92"><tspan fill="#94a3b8">2</tspan>    <tspan fill="#0284c7">"role"</tspan><tspan fill="#334155">: </tspan><tspan fill="#059669">"AI Intern @ Cerevora"</tspan><tspan fill="#334155">,</tspan></text>
+        <text x="20" y="116"><tspan fill="#94a3b8">3</tspan>    <tspan fill="#0284c7">"focus"</tspan><tspan fill="#334155">: [</tspan><tspan fill="#db2777">"RAG"</tspan><tspan fill="#334155">, </tspan><tspan fill="#d97706">"IDP"</tspan><tspan fill="#334155">, </tspan><tspan fill="#7c3aed">"SLM"</tspan><tspan fill="#334155">],</tspan></text>
+        <text x="20" y="140"><tspan fill="#94a3b8">4</tspan>    <tspan fill="#0284c7">"recall@5"</tspan><tspan fill="#334155">: </tspan><tspan fill="#059669" font-weight="700">0.720</tspan><tspan fill="#94a3b8">  # +2.9% lift</tspan></text>
+        <text x="20" y="164"><tspan fill="#94a3b8">5</tspan>    <tspan fill="#0284c7">"halluc."</tspan><tspan fill="#334155">: </tspan><tspan fill="#db2777">"8.0% → 2.0%"</tspan><tspan fill="#334155">,</tspan></text>
+        <text x="20" y="188"><tspan fill="#94a3b8">6</tspan>    <tspan fill="#0284c7">"honors"</tspan><tspan fill="#334155">: </tspan><tspan fill="#d97706">"SIH '25 · PIC '25"</tspan><tspan fill="#334155">,</tspan></text>
+        <text x="20" y="212"><tspan fill="#94a3b8">7</tspan>    <tspan fill="#0284c7">"paper"</tspan><tspan fill="#334155">: </tspan><tspan fill="#6366f1">"IJRASET #85419"</tspan></text>
+        <text x="20" y="234"><tspan fill="#94a3b8">8</tspan>  <tspan fill="#334155">&#125;</tspan><tspan fill="#ec4899" font-weight="800">|<animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></tspan></text>
+      </g>
+    </g>
+
+    <!-- Playful Floating Sticker Chip 1 (Top Right) -->
+    <g transform="translate(1038, 36)">
+      <animateTransform attributeName="transform" type="translate" values="1038 36;1038 31;1038 36" dur="4.2s" repeatCount="indefinite"/>
+      <rect width="122" height="28" rx="14" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.2" filter="url(#softShadowSm)"/>
+      <text x="61" y="18" text-anchor="middle" fill="#92400e" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700">★ SIH '25 Top 5</text>
+    </g>
+
+    <!-- Playful Floating Sticker Chip 2 (Bottom Right) -->
+    <g transform="translate(752, 304)">
+      <animateTransform attributeName="transform" type="translate" values="752 304;752 309;752 304" dur="4.8s" repeatCount="indefinite"/>
+      <rect width="146" height="28" rx="14" fill="#fce7f3" stroke="#ec4899" stroke-width="1.2" filter="url(#softShadowSm)"/>
+      <text x="73" y="18" text-anchor="middle" fill="#9d174d" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700">◈ Zero-Halluc. RAG</text>
+    </g>
+
+    <!-- Subtle Signature Mark (Bottom Right) -->
+    <g transform="translate(970, 326)">
+      <text x="176" y="0" text-anchor="end" fill="#64748b" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600">github.com/ishwaribhoyar</text>
+    </g>
+  </g>
+
+  <!-- Crisp Editorial Hairline Frame -->
+  <rect x="1" y="1" width="1198" height="390" rx="22" fill="none" stroke="#e2e8f0" stroke-width="1.6"/>
+</svg>

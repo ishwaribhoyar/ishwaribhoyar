@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 14" width="1200" height="14" role="presentation">
+  <defs>
+    <linearGradient id="divGrad" x1="0%" y1="0%" x2="200%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.18"/>
+      <stop offset="22%" stop-color="#6366f1"/>
+      <stop offset="42%" stop-color="#ec4899"/>
+      <stop offset="62%" stop-color="#f59e0b"/>
+      <stop offset="82%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0.18"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="-1 0" to="0 0" dur="5.5s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <rect x="24" y="5.5" width="1152" height="3" rx="1.5" fill="url(#divGrad)"/>
+  <circle cy="7" r="4" fill="#ffffff" stroke="#ec4899" stroke-width="2">
+    <animate attributeName="cx" values="40;1160;40" dur="7s" repeatCount="indefinite"/>
+    <animate attributeName="stroke" values="#6366f1;#ec4899;#f59e0b;#10b981;#6366f1" dur="7s" repeatCount="indefinite"/>
+  </circle>
+</svg>

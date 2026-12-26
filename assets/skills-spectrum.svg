@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 148" width="1200" height="148" role="img" aria-label="Core Engineering Arsenal">
+  <defs>
+    <linearGradient id="skTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="33%" stop-color="#8b5cf6"/>
+      <stop offset="66%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <clipPath id="skClip"><rect x="1" y="1" width="1198" height="146" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#skClip)">
+    <rect width="1200" height="148" fill="#fcfdff"/>
+    <rect width="1200" height="5" fill="url(#skTop)"/>
+    <text x="600.0" y="30" text-anchor="middle" fill="#475569" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" font-weight="700" letter-spacing="1.8">CORE ENGINEERING ARSENAL · RETRIEVAL · FOUNDATIONS · FULL-STACK</text>
+    
+    <g transform="translate(95.5, 48)">
+      <rect width="103.0" height="34" rx="17" fill="#e0f2fe" stroke="#0284c7" stroke-opacity="0.35" stroke-width="1.2"/>
+      <circle cx="14" cy="17" r="3.6" fill="#0284c7">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="2.80s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="21.2" fill="#0284c7" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">Hybrid RAG</text>
+    </g>
+    <g transform="translate(206.5, 48)">
+      <rect width="74.0" height="34" rx="17" fill="#dbeafe" stroke="#2563eb" stroke-opacity="0.35" stroke-width="1.2"/>
+      <circle cx="14" cy="17" r="3.6" fill="#2563eb">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="3.20s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="21.2" fill="#2563eb" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">FAISS</text>
+    </g>
+    <g transform="translate(288.5, 48)">
+      <rect width="74.0" height="34" rx="17" fill="#ffe4e6" stroke="#be123c" stroke-opacity="0.35" stroke-width="1.2"/>
+      <circle cx="14" cy="17" r="3.6" fill="#be123c">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="3.60s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="21.2" fill="#be123c" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">BM25</text>
+    </g>
+    <g transform="translate(370.5, 48)">
+      <rect width="103.0" height="34" rx="17" fill="#fef3c7" stroke="#b45309" stroke-opacity="0.35" stroke-width="1.2"/>
+      <circle cx="14" cy="17" r="3.6" fill="#b45309">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="4.00s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="21.2" fill="#b45309" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">RRF Fusion</text>
+    </g>
+    <g transform="translate(481.5, 48)">
+      <rect width="130.6" height="34" rx="17" fill="#ede9fe" stroke="#6d28d9" stroke-opacity="0.35" stroke-width="1.2"/>
+      <circle cx="14" cy="17" r="3.6" fill="#6d28d9">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="2.80s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="21.2" fill="#6d28d9" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">Cross-Encoders</text>
+    </g>
+    <g transform="translate(620.1, 48)">
+      <rect width="89.2" height="34" rx="17" fill="#ffedd5" stroke="#c2410c" stroke-opacity="0.35" stroke-width="1.2"/>
+      <circle cx="14" cy="17" r="3.6" fill="#c2410c">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="3.20s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="21.2" fill="#c2410c" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">ChromaDB</text>
+    </g>
+    <g transform="translate(717.4, 48)">
+      <rect width="137.5" height="34" rx="17" fill="#fce7f3" stroke="#be185d" stroke-opacity="0.35" stroke-width="1.2"/>
+      <circle cx="14" cy="17" r="3.6" fill="#be185d">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="3.60s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="21.2" fill="#be185d" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">Laya Guardrails</text>
+    </g>
+    <g transform="translate(862.9, 48)">
+      <rect width="109.9" height="34" rx="17" fill="#d1fae5" stroke="#047857" stroke-opacity="0.35" stroke-width="1.2"/>
+      <circle cx="14" cy="17" r="3.6" fill="#047857">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="4.00s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="21.2" fill="#047857" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">Mamba-2 SSM</text>
+    </g>
+    <g transform="translate(980.8, 48)">
+      <rect width="123.7" height="34" rx="17" fill="#f3e8ff" stroke="#7e22ce" stroke-opacity="0.35" stroke-width="1.2"/>
+      <circle cx="14" cy="17" r="3.6" fill="#7e22ce">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="2.80s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="21.2" fill="#7e22ce" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">Titans Memory</text>
+    </g>
+    <g transform="translate(80.0, 94)">
+      <rect width="75.4" height="34" rx="17" fill="#e0f2fe" stroke="#0284c7" stroke-opacity="0.35" stroke-width="1.2"/>
+      <circle cx="14" cy="17" r="3.6" fill="#0284c7">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="3.10s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="21.2" fill="#0284c7" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">Python</text>
+    </g>
+    <g transform="translate(163.4, 94)">
+      <rect width="82.3" height="34" rx="17" fill="#d1fae5" stroke="#047857" stroke-opacity="0.35" stroke-width="1.2"/>
+      <circle cx="14" cy="17" r="3.6" fill="#047857">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="3.50s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="21.2" fill="#047857" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">FastAPI</text>
+    </g>
+    <g transform="translate(253.7, 94)">
+      <rect width="82.3" height="34" rx="17" fill="#ffedd5" stroke="#c2410c" stroke-opacity="0.35" stroke-width="1.2"/>
+      <circle cx="14" cy="17" r="3.6" fill="#c2410c">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="3.90s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="21.2" fill="#c2410c" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">PyTorch</text>
+    </g>
+    <g transform="translate(344.0, 94)">
+      <rect width="103.0" height="34" rx="17" fill="#ede9fe" stroke="#6d28d9" stroke-opacity="0.35" stroke-width="1.2"/>
+      <circle cx="14" cy="17" r="3.6" fill="#6d28d9">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="4.30s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="21.2" fill="#6d28d9" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">Triton 3.0</text>
+    </g>
+    <g transform="translate(455.0, 94)">
+      <rect width="103.0" height="34" rx="17" fill="#dbeafe" stroke="#1d4ed8" stroke-opacity="0.35" stroke-width="1.2"/>
+      <circle cx="14" cy="17" r="3.6" fill="#1d4ed8">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="3.10s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="21.2" fill="#1d4ed8" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">TypeScript</text>
+    </g>
+    <g transform="translate(566.0, 94)">
+      <rect width="109.9" height="34" rx="17" fill="#e0f2fe" stroke="#0369a1" stroke-opacity="0.35" stroke-width="1.2"/>
+      <circle cx="14" cy="17" r="3.6" fill="#0369a1">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="3.50s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="21.2" fill="#0369a1" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">React 18/19</text>
+    </g>
+    <g transform="translate(683.9, 94)">
+      <rect width="103.0" height="34" rx="17" fill="#f1f5f9" stroke="#334155" stroke-opacity="0.35" stroke-width="1.2"/>
+      <circle cx="14" cy="17" r="3.6" fill="#334155">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="3.90s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="21.2" fill="#334155" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">Next.js 14</text>
+    </g>
+    <g transform="translate(794.9, 94)">
+      <rect width="116.8" height="34" rx="17" fill="#ccfbf1" stroke="#0f766e" stroke-opacity="0.35" stroke-width="1.2"/>
+      <circle cx="14" cy="17" r="3.6" fill="#0f766e">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="4.30s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="21.2" fill="#0f766e" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">C++ / Kotlin</text>
+    </g>
+    <g transform="translate(919.8, 94)">
+      <rect width="75.4" height="34" rx="17" fill="#e0f2fe" stroke="#0284c7" stroke-opacity="0.35" stroke-width="1.2"/>
+      <circle cx="14" cy="17" r="3.6" fill="#0284c7">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="3.10s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="21.2" fill="#0284c7" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">Docker</text>
+    </g>
+    <g transform="translate(1003.1, 94)">
+      <rect width="116.8" height="34" rx="17" fill="#fce7f3" stroke="#be185d" stroke-opacity="0.35" stroke-width="1.2"/>
+      <circle cx="14" cy="17" r="3.6" fill="#be185d">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="3.50s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="21.2" fill="#be185d" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">Gemini &amp; GPT</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1198" height="146" rx="18" fill="none" stroke="#e2e8f0" stroke-width="1.6"/>
+</svg>

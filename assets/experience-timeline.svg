@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-label="Experience and Milestone Timeline 2024 to 2026">
+  <defs>
+    <linearGradient id="tlSpine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="25%" stop-color="#f59e0b"/>
+      <stop offset="50%" stop-color="#0ea5e9"/>
+      <stop offset="75%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#e11d48"/>
+    </linearGradient>
+    <clipPath id="tlClip"><rect x="1" y="1" width="1198" height="248" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#tlClip)">
+    <rect width="1200" height="250" fill="#ffffff"/>
+    <rect width="1200" height="5" fill="url(#tlSpine)"/>
+    <text x="28" y="29" fill="#0f172a" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="700" letter-spacing="1.2">EXPERIENCE &amp; MILESTONE TIMELINE · 2024 → 2026</text>
+    <rect x="92" y="136" width="1016" height="4" rx="2" fill="url(#tlSpine)"/>
+    <circle cy="138" r="6" fill="#0f172a" stroke="#ffffff" stroke-width="2">
+      <animate attributeName="cx" values="92;1108;92" dur="7.5s" repeatCount="indefinite"/>
+    </circle>
+    
+    <line x1="92.0" y1="126" x2="92.0" y2="104" stroke="#6366f1" stroke-width="2" stroke-opacity="0.55"/>
+    <circle cx="92.0" cy="138" r="11" fill="#ffffff" stroke="#6366f1" stroke-width="2.6"/>
+    <circle cx="92.0" cy="138" r="4.5" fill="#6366f1">
+      <animate attributeName="r" values="3.5;5.6;3.5" dur="2.20s" repeatCount="indefinite"/>
+    </circle>
+    <text x="92.0" y="54" text-anchor="middle" fill="#6366f1" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="700">2024</text>
+    <text x="92.0" y="72" text-anchor="middle" fill="#0f172a" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="800">Eureka Zonal</text>
+    <text x="92.0" y="89" text-anchor="middle" fill="#475569" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5">IIT Bombay E-Cell</text>
+    <text x="92.0" y="102" text-anchor="middle" fill="#64748b" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5">&amp; NIIT Cert.</text>
+    <line x1="237.1" y1="150" x2="237.1" y2="172" stroke="#d97706" stroke-width="2" stroke-opacity="0.55"/>
+    <circle cx="237.1" cy="138" r="11" fill="#ffffff" stroke="#d97706" stroke-width="2.6"/>
+    <circle cx="237.1" cy="138" r="4.5" fill="#d97706">
+      <animate attributeName="r" values="3.5;5.6;3.5" dur="2.45s" repeatCount="indefinite"/>
+    </circle>
+    <text x="237.1" y="188" text-anchor="middle" fill="#d97706" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="700">FEB &#x27;25</text>
+    <text x="237.1" y="206" text-anchor="middle" fill="#0f172a" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="800">PIC &#x27;25 Winner</text>
+    <text x="237.1" y="222" text-anchor="middle" fill="#475569" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5">Patent Gems · Hon.</text>
+    <text x="237.1" y="235" text-anchor="middle" fill="#64748b" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5">Nitin Gadkari</text>
+    <line x1="382.3" y1="126" x2="382.3" y2="104" stroke="#db2777" stroke-width="2" stroke-opacity="0.55"/>
+    <circle cx="382.3" cy="138" r="11" fill="#ffffff" stroke="#db2777" stroke-width="2.6"/>
+    <circle cx="382.3" cy="138" r="4.5" fill="#db2777">
+      <animate attributeName="r" values="3.5;5.6;3.5" dur="2.70s" repeatCount="indefinite"/>
+    </circle>
+    <text x="382.3" y="54" text-anchor="middle" fill="#db2777" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="700">FEB &#x27;25</text>
+    <text x="382.3" y="72" text-anchor="middle" fill="#0f172a" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="800">ComputSav 2×</text>
+    <text x="382.3" y="89" text-anchor="middle" fill="#475569" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5">2nd Prize Paper</text>
+    <text x="382.3" y="102" text-anchor="middle" fill="#64748b" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5">&amp; Project</text>
+    <line x1="527.4" y1="150" x2="527.4" y2="172" stroke="#0284c7" stroke-width="2" stroke-opacity="0.55"/>
+    <circle cx="527.4" cy="138" r="11" fill="#ffffff" stroke="#0284c7" stroke-width="2.6"/>
+    <circle cx="527.4" cy="138" r="4.5" fill="#0284c7">
+      <animate attributeName="r" values="3.5;5.6;3.5" dur="2.95s" repeatCount="indefinite"/>
+    </circle>
+    <text x="527.4" y="188" text-anchor="middle" fill="#0284c7" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="700">DEC &#x27;25</text>
+    <text x="527.4" y="206" text-anchor="middle" fill="#0f172a" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="800">SIH &#x27;25 Top 5</text>
+    <text x="527.4" y="222" text-anchor="middle" fill="#475569" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5">1st Runner-Up</text>
+    <text x="527.4" y="235" text-anchor="middle" fill="#64748b" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5">68K+ Teams</text>
+    <line x1="672.6" y1="126" x2="672.6" y2="104" stroke="#059669" stroke-width="2" stroke-opacity="0.55"/>
+    <circle cx="672.6" cy="138" r="11" fill="#ffffff" stroke="#059669" stroke-width="2.6"/>
+    <circle cx="672.6" cy="138" r="4.5" fill="#059669">
+      <animate attributeName="r" values="3.5;5.6;3.5" dur="3.20s" repeatCount="indefinite"/>
+    </circle>
+    <text x="672.6" y="54" text-anchor="middle" fill="#059669" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="700">FEB &#x27;26</text>
+    <text x="672.6" y="72" text-anchor="middle" fill="#0f172a" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="800">ITNetworkZ</text>
+    <text x="672.6" y="89" text-anchor="middle" fill="#475569" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5">AI / QA Intern</text>
+    <text x="672.6" y="102" text-anchor="middle" fill="#64748b" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5">(Nagpur)</text>
+    <line x1="817.7" y1="150" x2="817.7" y2="172" stroke="#ea580c" stroke-width="2" stroke-opacity="0.55"/>
+    <circle cx="817.7" cy="138" r="11" fill="#ffffff" stroke="#ea580c" stroke-width="2.6"/>
+    <circle cx="817.7" cy="138" r="4.5" fill="#ea580c">
+      <animate attributeName="r" values="3.5;5.6;3.5" dur="3.45s" repeatCount="indefinite"/>
+    </circle>
+    <text x="817.7" y="188" text-anchor="middle" fill="#ea580c" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="700">Q1 &#x27;26</text>
+    <text x="817.7" y="206" text-anchor="middle" fill="#0f172a" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="800">CODEX &amp; Sprint</text>
+    <text x="817.7" y="222" text-anchor="middle" fill="#475569" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5">2nd &amp; 1st</text>
+    <text x="817.7" y="235" text-anchor="middle" fill="#64748b" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5">Runner-Ups</text>
+    <line x1="962.9" y1="126" x2="962.9" y2="104" stroke="#7c3aed" stroke-width="2" stroke-opacity="0.55"/>
+    <circle cx="962.9" cy="138" r="11" fill="#ffffff" stroke="#7c3aed" stroke-width="2.6"/>
+    <circle cx="962.9" cy="138" r="4.5" fill="#7c3aed">
+      <animate attributeName="r" values="3.5;5.6;3.5" dur="3.70s" repeatCount="indefinite"/>
+    </circle>
+    <text x="962.9" y="54" text-anchor="middle" fill="#7c3aed" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="700">OCT &#x27;26</text>
+    <text x="962.9" y="72" text-anchor="middle" fill="#0f172a" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="800">IJRASET #85419</text>
+    <text x="962.9" y="89" text-anchor="middle" fill="#475569" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5">IVERI-Hyperion</text>
+    <text x="962.9" y="102" text-anchor="middle" fill="#64748b" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5">Paper + DOI</text>
+    <line x1="1108.0" y1="150" x2="1108.0" y2="172" stroke="#e11d48" stroke-width="2" stroke-opacity="0.55"/>
+    <circle cx="1108.0" cy="138" r="11" fill="#ffffff" stroke="#e11d48" stroke-width="2.6"/>
+    <circle cx="1108.0" cy="138" r="4.5" fill="#e11d48">
+      <animate attributeName="r" values="3.5;5.6;3.5" dur="3.95s" repeatCount="indefinite"/>
+    </circle>
+    <text x="1108.0" y="188" text-anchor="middle" fill="#e11d48" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="700">DEC &#x27;26</text>
+    <text x="1108.0" y="206" text-anchor="middle" fill="#0f172a" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="800">Cerevora Tech</text>
+    <text x="1108.0" y="222" text-anchor="middle" fill="#475569" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5">AI Engineer</text>
+    <text x="1108.0" y="235" text-anchor="middle" fill="#64748b" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5">Intern (Present)</text>
+  </g>
+  <rect x="1" y="1" width="1198" height="248" rx="20" fill="none" stroke="#e2e8f0" stroke-width="1.6"/>
+</svg>
