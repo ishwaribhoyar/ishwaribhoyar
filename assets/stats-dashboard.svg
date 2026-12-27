@@ -50,7 +50,7 @@
       <g transform="translate(196, 228)">
         <rect width="148" height="60" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-opacity="0.28" stroke-width="1.2"/>
         <text x="14" y="21" fill="#475569" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.2" font-weight="700" letter-spacing="0.6">ACTIVE DAYS</text>
-        <text x="14" y="47" fill="#ea580c" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="800">49</text>
+        <text x="14" y="47" fill="#ea580c" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="800">48</text>
       </g>
     <text x="34" y="309" fill="#64748b" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" font-weight="600">PRs: 2 · Repos: 15 · Starred: 15 · Streak: 5d</text>
 
