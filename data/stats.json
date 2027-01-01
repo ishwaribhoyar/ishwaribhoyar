@@ -750,27 +750,27 @@
             "languages": {
               "edges": [
                 {
-                  "size": 146043,
+                  "size": 141567,
                   "node": {
                     "name": "JavaScript"
                   }
                 },
                 {
-                  "size": 32819,
+                  "size": 67619,
                   "node": {
                     "name": "CSS"
+                  }
+                },
+                {
+                  "size": 715,
+                  "node": {
+                    "name": "HTML"
                   }
                 },
                 {
                   "size": 671,
                   "node": {
                     "name": "Dockerfile"
-                  }
-                },
-                {
-                  "size": 662,
-                  "node": {
-                    "name": "HTML"
                   }
                 }
               ]
@@ -784,7 +784,7 @@
             "languages": {
               "edges": [
                 {
-                  "size": 108376,
+                  "size": 144308,
                   "node": {
                     "name": "JavaScript"
                   }
@@ -825,13 +825,13 @@
         "totalCount": 15
       },
       "contributionsCollection": {
-        "totalCommitContributions": 315,
+        "totalCommitContributions": 322,
         "totalPullRequestContributions": 2,
         "totalIssueContributions": 0,
         "totalRepositoryContributions": 15,
         "restrictedContributionsCount": 128,
         "contributionCalendar": {
-          "totalContributions": 460,
+          "totalContributions": 467,
           "weeks": [
             {
               "contributionDays": [
@@ -2521,7 +2521,7 @@
                 },
                 {
                   "date": "2027-01-01",
-                  "contributionCount": 0
+                  "contributionCount": 7
                 }
               ]
             }
